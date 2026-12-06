@@ -119,6 +119,8 @@ The local-volatility suite covers LV0–LV10: engine/AD scaling, time steps, mem
 
 `run_profiler_vs_grid.py` compares a full grid, the original probe-based selector and SHA, with SQLite phase labels and optional CSV exports (`--export`). Its dry run executes small benchmarks and writes a summary; the guarded profiler's dry run uses synthetic timings and writes timestamped artefacts. The guarded study measures an observation pool and replays selection policies against it; selected-cell savings do not mean the evaluation itself avoided those measurements.
 
+Replay the recorded GCP grid with `python experiments/run_mfgp_vs_sha.py` to compare a multi-fidelity Gaussian process with plain and guarded SHA. The [experiment and GP walkthrough](docs/mfgp_vs_sha.md) covers the matched budgets, pilot results and held-out evaluation plan.
+
 For cloud execution, `scripts/run_cloud_profiler.sh` orchestrates VMs, retrieves/merges databases and exports results; `scripts/run_guarded_sha_gcp.sh` gathers per-instance local-volatility observations and combines the analysis. Both require an authenticated `gcloud` setup, your project ID, billing and quota. Inspect their `--help` and defaults, including region, machine types and repository branch, before use. [Cloud reproduction notes](docs/cloud_profiler.md) describe the original workflow but contain historical account-specific values and estimates; use the scripts for current options.
 
 ## Flask API + frontend

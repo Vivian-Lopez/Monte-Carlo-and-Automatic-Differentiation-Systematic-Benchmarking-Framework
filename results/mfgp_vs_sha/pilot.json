@@ -1,0 +1,2402 @@
+{
+  "observations": "results/guarded_sha_local_vol_gcp/20260611_152107/combined_clean/20260611_153812/candidate_observations.csv",
+  "budgets": [
+    1000,
+    5000,
+    25000,
+    100000
+  ],
+  "tasks": {
+    "price_only": {
+      "plain_sha": {
+        "queries": {
+          "1000": [
+            "price_only|european_local_vol|cpu|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "5000": [
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "25000": [
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "100000": [
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ]
+        },
+        "path_count": 620000,
+        "full_runs": 4,
+        "replay_runtime_ms": 2987.118250666678,
+        "replay_cost": 0.00014937105059148058,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        }
+      },
+      "gp_matched_plain_sha": {
+        "queries": {
+          "1000": [
+            "price_only|european_local_vol|cpu|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "5000": [
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4"
+          ],
+          "25000": [
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4"
+          ],
+          "100000": [
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4"
+          ]
+        },
+        "path_count": 620000,
+        "full_runs": 4,
+        "replay_runtime_ms": 3869.0515946666815,
+        "replay_cost": 0.00019575859687623247,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|n2-standard-4",
+            "regret_pct": 12.953699953169728
+          },
+          "balanced": {
+            "candidate": "price_only|european_local_vol|rust|none|n2-standard-4",
+            "regret_pct": 17.530480049225172
+          },
+          "cost_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|n2-standard-4",
+            "regret_pct": 22.268744121259477
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1694.3637477484972,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1357.7572385935582,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 823.1613366914038,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 669.7908827078953,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1221.2421530546578,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1242.6425349805932,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 650.522364413505,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 557.8233363804727,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1262.9912427451065,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 970.8960389791391,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 623.9291908810956,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 523.529914139543,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 1240.0282161169116,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 959.9046079874246,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 548.9244205730819,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 641.2656407090559,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 1144.965443401531,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 872.9510083291468,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 590.0736335840778,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 487.17580859244885,
+              "full_log_runtime_sd": 1.9619990705779426
+            }
+          },
+          "25000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1638.760528044799,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1313.200292576433,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 816.6903577351759,
+              "full_log_runtime_sd": 1.228415219939904
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 614.9364585194862,
+              "full_log_runtime_sd": 1.2284152199399048
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1128.7696349573207,
+              "full_log_runtime_sd": 1.7880252409817412
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1148.5495788726732,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 593.1808003497441,
+              "full_log_runtime_sd": 1.2284152199399039
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 478.31053124948994,
+              "full_log_runtime_sd": 1.228415219939904
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1155.8294891947219,
+              "full_log_runtime_sd": 1.7880252409817419
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 888.5178573014964,
+              "full_log_runtime_sd": 1.7880252409817419
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 562.5467353339383,
+              "full_log_runtime_sd": 1.2284152199399043
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 439.08551879057615,
+              "full_log_runtime_sd": 1.2284152199399045
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 1001.3891740940599,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 775.1743630573834,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 447.2573187072517,
+              "full_log_runtime_sd": 1.2284152199399043
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 390.6459093336902,
+              "full_log_runtime_sd": 1.2284152199399048
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 1026.0457062221294,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 782.2835518751008,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 506.5292982830338,
+              "full_log_runtime_sd": 1.2284152199399045
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 399.8753453638126,
+              "full_log_runtime_sd": 1.228415219939904
+            }
+          },
+          "100000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1505.3705972916418,
+              "full_log_runtime_sd": 1.7039071537727575
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 935.1631706992591,
+              "full_log_runtime_sd": 1.4059734153752
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 817.2603764506116,
+              "full_log_runtime_sd": 0.9999312429256024
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 604.9811790129252,
+              "full_log_runtime_sd": 0.693829479005284
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1047.2756411357227,
+              "full_log_runtime_sd": 1.728003496838259
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 826.1024702257832,
+              "full_log_runtime_sd": 1.4347055640459576
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 599.1768879992233,
+              "full_log_runtime_sd": 1.0357235279159094
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 481.8316681630755,
+              "full_log_runtime_sd": 0.9691967468411209
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1072.4689220756404,
+              "full_log_runtime_sd": 1.7039071537727575
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 639.124690805292,
+              "full_log_runtime_sd": 1.4059734153752002
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 568.2764986417974,
+              "full_log_runtime_sd": 0.9999312429256026
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 442.40315848342124,
+              "full_log_runtime_sd": 0.6938294790052852
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 897.8352388071538,
+              "full_log_runtime_sd": 1.665410122523988
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 465.0618977500663,
+              "full_log_runtime_sd": 0.6949634078072366
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 457.58611888223174,
+              "full_log_runtime_sd": 0.693922078167704
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 401.24382976229157,
+              "full_log_runtime_sd": 0.69379703633103
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 955.7779839260213,
+              "full_log_runtime_sd": 1.7039071537727573
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 564.9148661657214,
+              "full_log_runtime_sd": 1.4059734153752
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 513.5725880579436,
+              "full_log_runtime_sd": 0.9999312429256024
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 406.65668665159563,
+              "full_log_runtime_sd": 0.6938294790052852
+            }
+          }
+        }
+      },
+      "guarded_sha": {
+        "queries": {
+          "1000": [
+            "price_only|european_local_vol|cpu|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "5000": [
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "25000": [
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "100000": [
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ]
+        },
+        "path_count": 1715000,
+        "full_runs": 13,
+        "replay_runtime_ms": 10174.350642666666,
+        "replay_cost": 0.0005302700888847042,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        }
+      },
+      "gp_matched_guarded_sha": {
+        "queries": {
+          "1000": [
+            "price_only|european_local_vol|cpu|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "5000": [
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4"
+          ],
+          "25000": [
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4"
+          ],
+          "100000": [
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4"
+          ]
+        },
+        "path_count": 1715000,
+        "full_runs": 13,
+        "replay_runtime_ms": 10232.280842333328,
+        "replay_cost": 0.0005059875194628277,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1694.3637477484972,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1357.7572385935582,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 823.1613366914038,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 669.7908827078953,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1221.2421530546578,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1242.6425349805932,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 650.522364413505,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 557.8233363804727,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1262.9912427451065,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 970.8960389791391,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 623.9291908810956,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 523.529914139543,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 1240.0282161169116,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 959.9046079874246,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 548.9244205730819,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 641.2656407090559,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 1144.965443401531,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 872.9510083291468,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 590.0736335840778,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 487.17580859244885,
+              "full_log_runtime_sd": 1.9619990705779426
+            }
+          },
+          "25000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1364.282987039929,
+              "full_log_runtime_sd": 1.5849251060254081
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1262.5402231505611,
+              "full_log_runtime_sd": 1.514306036791885
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 816.6572045757234,
+              "full_log_runtime_sd": 1.2284151925090008
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 614.9114954643101,
+              "full_log_runtime_sd": 1.2284151925090003
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 939.7109479423872,
+              "full_log_runtime_sd": 1.5849251060254081
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1104.2413330295442,
+              "full_log_runtime_sd": 1.514306036791885
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 593.1567204552389,
+              "full_log_runtime_sd": 1.2284151925090003
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 478.29111445932,
+              "full_log_runtime_sd": 1.2284151925090003
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 966.2809120370661,
+              "full_log_runtime_sd": 1.5711008487139568
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 869.4404755727414,
+              "full_log_runtime_sd": 1.2284473966088678
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 562.7112987039906,
+              "full_log_runtime_sd": 1.228351802732543
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 439.2139657056048,
+              "full_log_runtime_sd": 1.2283518027325424
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 832.6704727314661,
+              "full_log_runtime_sd": 1.5711008487139566
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 741.5347737000745,
+              "full_log_runtime_sd": 1.2284473966088678
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 447.1967241432507,
+              "full_log_runtime_sd": 1.2283518027325426
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 390.5929845014632,
+              "full_log_runtime_sd": 1.2283518027325435
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 765.2413791929639,
+              "full_log_runtime_sd": 1.2287840535494052
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 726.0248823823152,
+              "full_log_runtime_sd": 1.2284251506387154
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 505.3873149719869,
+              "full_log_runtime_sd": 1.228329969076734
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 398.9738161285788,
+              "full_log_runtime_sd": 1.2283299690767342
+            }
+          },
+          "100000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1285.2259297828116,
+              "full_log_runtime_sd": 1.2559909189799572
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1240.7557152653294,
+              "full_log_runtime_sd": 1.4110823050279397
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 830.1074796353229,
+              "full_log_runtime_sd": 0.6937700549691532
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 605.0976011311424,
+              "full_log_runtime_sd": 0.6937700549691532
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 710.6317467762127,
+              "full_log_runtime_sd": 0.6947084139435555
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1029.4481096071731,
+              "full_log_runtime_sd": 1.3887829031909227
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 592.3387604930103,
+              "full_log_runtime_sd": 0.6937531631123863
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 474.54067374780766,
+              "full_log_runtime_sd": 0.6937531631123869
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 918.3524793738087,
+              "full_log_runtime_sd": 0.6946826030015837
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 863.7084261180709,
+              "full_log_runtime_sd": 1.1016587465318564
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 560.214231954668,
+              "full_log_runtime_sd": 0.6937526643290435
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 442.3236003093956,
+              "full_log_runtime_sd": 0.6937526643290441
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 925.0803892165865,
+              "full_log_runtime_sd": 0.694682603001583
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 756.2155260509369,
+              "full_log_runtime_sd": 1.1016587465318564
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 458.48790860625866,
+              "full_log_runtime_sd": 0.6937526643290435
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 402.0252366944671,
+              "full_log_runtime_sd": 0.6937526643290454
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 747.0221071322245,
+              "full_log_runtime_sd": 1.0090557928588488
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 726.994081210706,
+              "full_log_runtime_sd": 1.1061921331307882
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 512.0358027305266,
+              "full_log_runtime_sd": 0.6937671539479012
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 406.5266748204809,
+              "full_log_runtime_sd": 0.6937671539479006
+            }
+          }
+        }
+      },
+      "gp_lean": {
+        "queries": {
+          "1000": [
+            "price_only|european_local_vol|cpu|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "5000": [
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4"
+          ],
+          "25000": [
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4"
+          ],
+          "100000": [
+            "price_only|european_local_vol|jax|none|n2d-standard-4"
+          ]
+        },
+        "path_count": 295000,
+        "full_runs": 1,
+        "replay_runtime_ms": 1656.5400903333652,
+        "replay_cost": 8.106767614875557e-05,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "regret_pct": 37.081751000627094
+          },
+          "balanced": {
+            "candidate": "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "regret_pct": 37.772916932553734
+          },
+          "cost_sensitive": {
+            "candidate": "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "regret_pct": 38.48846949010063
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1694.3637477484972,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1357.7572385935582,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 823.1613366914038,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 669.7908827078953,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1221.2421530546578,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1242.6425349805932,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 650.522364413505,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 557.8233363804727,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1262.9912427451065,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 970.8960389791391,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 623.9291908810956,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 523.529914139543,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 1240.0282161169116,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 959.9046079874246,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 548.9244205730819,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 641.2656407090559,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 1144.965443401531,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 872.9510083291468,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 590.0736335840778,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 487.17580859244885,
+              "full_log_runtime_sd": 1.9619990705779426
+            }
+          },
+          "25000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1638.760528044799,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1313.200292576433,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 816.6903577351759,
+              "full_log_runtime_sd": 1.228415219939904
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 614.9364585194862,
+              "full_log_runtime_sd": 1.2284152199399048
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1128.7696349573207,
+              "full_log_runtime_sd": 1.7880252409817412
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1148.5495788726732,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 593.1808003497441,
+              "full_log_runtime_sd": 1.2284152199399039
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 478.31053124948994,
+              "full_log_runtime_sd": 1.228415219939904
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1155.8294891947219,
+              "full_log_runtime_sd": 1.7880252409817419
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 888.5178573014964,
+              "full_log_runtime_sd": 1.7880252409817419
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 562.5467353339383,
+              "full_log_runtime_sd": 1.2284152199399043
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 439.08551879057615,
+              "full_log_runtime_sd": 1.2284152199399045
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 1001.3891740940599,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 775.1743630573834,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 447.2573187072517,
+              "full_log_runtime_sd": 1.2284152199399043
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 390.6459093336902,
+              "full_log_runtime_sd": 1.2284152199399048
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 1026.0457062221294,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 782.2835518751008,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 506.5292982830338,
+              "full_log_runtime_sd": 1.2284152199399045
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 399.8753453638126,
+              "full_log_runtime_sd": 1.228415219939904
+            }
+          },
+          "100000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1525.006734512519,
+              "full_log_runtime_sd": 1.7293527435491276
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 947.263010521943,
+              "full_log_runtime_sd": 1.4362195638358604
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 827.2612040031786,
+              "full_log_runtime_sd": 1.0376943218400332
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 623.6777416904526,
+              "full_log_runtime_sd": 0.981455155769403
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1050.4166201006362,
+              "full_log_runtime_sd": 1.7293527435491276
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 828.4939761032797,
+              "full_log_runtime_sd": 1.4362195638358604
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 600.8586466598406,
+              "full_log_runtime_sd": 1.0376943218400336
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 485.10968543750704,
+              "full_log_runtime_sd": 0.981455155769403
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1072.7198882496402,
+              "full_log_runtime_sd": 1.703915510008754
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 639.2077971062951,
+              "full_log_runtime_sd": 1.4059765426137567
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 568.3957187637202,
+              "full_log_runtime_sd": 0.9999426878878108
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 442.50334975635354,
+              "full_log_runtime_sd": 0.6938486995017313
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 897.9729561780883,
+              "full_log_runtime_sd": 1.665413796143908
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 465.05693603044955,
+              "full_log_runtime_sd": 0.6949634504047209
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 457.5887942951089,
+              "full_log_runtime_sd": 0.6939220909798262
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 401.33321939081105,
+              "full_log_runtime_sd": 0.6938156366710884
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 956.0016435014941,
+              "full_log_runtime_sd": 1.7039155100087542
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 564.9883228566996,
+              "full_log_runtime_sd": 1.4059765426137567
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 513.6803317121525,
+              "full_log_runtime_sd": 0.9999426878878095
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 406.7487824024979,
+              "full_log_runtime_sd": 0.6938486995017288
+            }
+          }
+        }
+      },
+      "latest_probe_lean": {
+        "queries": {
+          "1000": [
+            "price_only|european_local_vol|cpu|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "5000": [
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4"
+          ],
+          "25000": [
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4"
+          ],
+          "100000": [
+            "price_only|european_local_vol|rust|none|t2d-standard-4"
+          ]
+        },
+        "path_count": 295000,
+        "full_runs": 1,
+        "replay_runtime_ms": 1481.1024556666723,
+        "replay_cost": 7.31061640819802e-05,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        }
+      },
+      "gp_lean_final_median": {
+        "queries": {
+          "1000": [
+            "price_only|european_local_vol|cpu|none|e2-standard-4",
+            "price_only|european_local_vol|jax|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2-standard-4",
+            "price_only|european_local_vol|jax|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpu|none|n2d-standard-4",
+            "price_only|european_local_vol|jax|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpu|none|t2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpu|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4"
+          ],
+          "5000": [
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2-standard-4",
+            "price_only|european_local_vol|cpp|none|c2d-standard-4",
+            "price_only|european_local_vol|rust|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2d-standard-4",
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|cpp|none|e2-standard-4",
+            "price_only|european_local_vol|cpp|none|n2-standard-4"
+          ],
+          "25000": [
+            "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|c2d-standard-4",
+            "price_only|european_local_vol|jax|none|t2d-standard-4",
+            "price_only|european_local_vol|rust|none|n2d-standard-4",
+            "price_only|european_local_vol|cpp|none|t2d-standard-4"
+          ],
+          "100000": [
+            "price_only|european_local_vol|rust|none|t2d-standard-4"
+          ]
+        },
+        "path_count": 295000,
+        "full_runs": 1,
+        "replay_runtime_ms": 1493.4832970000164,
+        "replay_cost": 7.28708674717252e-05,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "price_only|european_local_vol|rust|none|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1694.3637477484972,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1357.7572385935582,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 823.1613366914038,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 669.7908827078953,
+              "full_log_runtime_sd": 1.9619990705779429
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1221.2421530546578,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1242.6425349805932,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 650.522364413505,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 557.8233363804727,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1262.9912427451065,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 970.8960389791391,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 623.9291908810956,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 523.529914139543,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 1240.0282161169116,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 959.9046079874246,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 548.9244205730819,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 641.2656407090559,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 1144.965443401531,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 872.9510083291468,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 590.0736335840778,
+              "full_log_runtime_sd": 1.9619990705779426
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 487.17580859244885,
+              "full_log_runtime_sd": 1.9619990705779426
+            }
+          },
+          "25000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1638.760528044799,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 1313.200292576433,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 816.6903577351759,
+              "full_log_runtime_sd": 1.228415219939904
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 614.9364585194862,
+              "full_log_runtime_sd": 1.2284152199399048
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1128.7696349573207,
+              "full_log_runtime_sd": 1.7880252409817412
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 1148.5495788726732,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 593.1808003497441,
+              "full_log_runtime_sd": 1.2284152199399039
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 478.31053124948994,
+              "full_log_runtime_sd": 1.228415219939904
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1155.8294891947219,
+              "full_log_runtime_sd": 1.7880252409817419
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 888.5178573014964,
+              "full_log_runtime_sd": 1.7880252409817419
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 562.5467353339383,
+              "full_log_runtime_sd": 1.2284152199399043
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 439.08551879057615,
+              "full_log_runtime_sd": 1.2284152199399045
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 1001.3891740940599,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 775.1743630573834,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 447.2573187072517,
+              "full_log_runtime_sd": 1.2284152199399043
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 390.6459093336902,
+              "full_log_runtime_sd": 1.2284152199399048
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 1026.0457062221294,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 782.2835518751008,
+              "full_log_runtime_sd": 1.7880252409817416
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 506.5292982830338,
+              "full_log_runtime_sd": 1.2284152199399045
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 399.8753453638126,
+              "full_log_runtime_sd": 1.228415219939904
+            }
+          },
+          "100000": {
+            "price_only|european_local_vol|cpu|none|e2-standard-4": {
+              "full_runtime_median_ms": 1525.006734512519,
+              "full_log_runtime_sd": 1.7293527435491276
+            },
+            "price_only|european_local_vol|jax|none|e2-standard-4": {
+              "full_runtime_median_ms": 947.263010521943,
+              "full_log_runtime_sd": 1.4362195638358604
+            },
+            "price_only|european_local_vol|cpp|none|e2-standard-4": {
+              "full_runtime_median_ms": 827.2612040031786,
+              "full_log_runtime_sd": 1.0376943218400332
+            },
+            "price_only|european_local_vol|rust|none|e2-standard-4": {
+              "full_runtime_median_ms": 623.6777416904526,
+              "full_log_runtime_sd": 0.981455155769403
+            },
+            "price_only|european_local_vol|cpu|none|n2-standard-4": {
+              "full_runtime_median_ms": 1050.4166201006362,
+              "full_log_runtime_sd": 1.7293527435491276
+            },
+            "price_only|european_local_vol|jax|none|n2-standard-4": {
+              "full_runtime_median_ms": 828.4939761032797,
+              "full_log_runtime_sd": 1.4362195638358604
+            },
+            "price_only|european_local_vol|cpp|none|n2-standard-4": {
+              "full_runtime_median_ms": 600.8586466598406,
+              "full_log_runtime_sd": 1.0376943218400336
+            },
+            "price_only|european_local_vol|rust|none|n2-standard-4": {
+              "full_runtime_median_ms": 485.10968543750704,
+              "full_log_runtime_sd": 0.981455155769403
+            },
+            "price_only|european_local_vol|cpu|none|n2d-standard-4": {
+              "full_runtime_median_ms": 1072.7198882496402,
+              "full_log_runtime_sd": 1.703915510008754
+            },
+            "price_only|european_local_vol|jax|none|n2d-standard-4": {
+              "full_runtime_median_ms": 639.2077971062951,
+              "full_log_runtime_sd": 1.4059765426137567
+            },
+            "price_only|european_local_vol|cpp|none|n2d-standard-4": {
+              "full_runtime_median_ms": 568.3957187637202,
+              "full_log_runtime_sd": 0.9999426878878108
+            },
+            "price_only|european_local_vol|rust|none|n2d-standard-4": {
+              "full_runtime_median_ms": 442.50334975635354,
+              "full_log_runtime_sd": 0.6938486995017313
+            },
+            "price_only|european_local_vol|cpu|none|t2d-standard-4": {
+              "full_runtime_median_ms": 897.9729561780883,
+              "full_log_runtime_sd": 1.665413796143908
+            },
+            "price_only|european_local_vol|jax|none|t2d-standard-4": {
+              "full_runtime_median_ms": 465.05693603044955,
+              "full_log_runtime_sd": 0.6949634504047209
+            },
+            "price_only|european_local_vol|cpp|none|t2d-standard-4": {
+              "full_runtime_median_ms": 457.5887942951089,
+              "full_log_runtime_sd": 0.6939220909798262
+            },
+            "price_only|european_local_vol|rust|none|t2d-standard-4": {
+              "full_runtime_median_ms": 401.33321939081105,
+              "full_log_runtime_sd": 0.6938156366710884
+            },
+            "price_only|european_local_vol|cpu|none|c2d-standard-4": {
+              "full_runtime_median_ms": 956.0016435014941,
+              "full_log_runtime_sd": 1.7039155100087542
+            },
+            "price_only|european_local_vol|jax|none|c2d-standard-4": {
+              "full_runtime_median_ms": 564.9883228566996,
+              "full_log_runtime_sd": 1.4059765426137567
+            },
+            "price_only|european_local_vol|cpp|none|c2d-standard-4": {
+              "full_runtime_median_ms": 513.6803317121525,
+              "full_log_runtime_sd": 0.9999426878878095
+            },
+            "price_only|european_local_vol|rust|none|c2d-standard-4": {
+              "full_runtime_median_ms": 406.7487824024979,
+              "full_log_runtime_sd": 0.6938486995017288
+            }
+          }
+        }
+      }
+    },
+    "ad_required": {
+      "plain_sha": {
+        "queries": {
+          "1000": [
+            "ad_required|european_local_vol|jax|forward|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "5000": [
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "25000": [
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "100000": [
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ]
+        },
+        "path_count": 410000,
+        "full_runs": 3,
+        "replay_runtime_ms": 5663.021088999988,
+        "replay_cost": 0.00029212222362660483,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        }
+      },
+      "gp_matched_plain_sha": {
+        "queries": {
+          "1000": [
+            "ad_required|european_local_vol|jax|forward|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "5000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4"
+          ],
+          "25000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4"
+          ],
+          "100000": [
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4"
+          ]
+        },
+        "path_count": 410000,
+        "full_runs": 3,
+        "replay_runtime_ms": 9711.473306000002,
+        "replay_cost": 0.0005018288903378463,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "regret_pct": 99.52257467027619
+          },
+          "balanced": {
+            "candidate": "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "regret_pct": 99.52257467027614
+          },
+          "cost_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "regret_pct": 99.52257467027611
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 6092.439159836151,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 3763.8131038122124,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 5831.2741194099035,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 3658.1036647831406,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 4388.7605783805175,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 2873.532380514332,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 4205.608310401715,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 2839.5381258918133,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 3871.7344644847158,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 2488.860549545674,
+              "full_log_runtime_sd": 1.9620040777625696
+            }
+          },
+          "25000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 4405.494372937419,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2679.2408535983805,
+              "full_log_runtime_sd": 1.2285500167572267
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 4005.710618114156,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2306.2975897310293,
+              "full_log_runtime_sd": 1.228550016757226
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 2781.024205865486,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1496.7567368019577,
+              "full_log_runtime_sd": 1.2285500167572267
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 2536.8633157702197,
+              "full_log_runtime_sd": 1.678298384362867
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1316.3467169816308,
+              "full_log_runtime_sd": 1.2285500167572265
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 2437.8095110966074,
+              "full_log_runtime_sd": 1.678298384362867
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1276.9853878415036,
+              "full_log_runtime_sd": 1.2285500167572267
+            }
+          },
+          "100000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 4111.593762418671,
+              "full_log_runtime_sd": 1.578300023965981
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2450.2117033585114,
+              "full_log_runtime_sd": 0.9817408888519537
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 3738.480496687349,
+              "full_log_runtime_sd": 1.5783000239659806
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2109.148693443135,
+              "full_log_runtime_sd": 0.9817408888519525
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 2561.7606651547258,
+              "full_log_runtime_sd": 1.5393474846538548
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1327.9802140536606,
+              "full_log_runtime_sd": 0.6938543954056826
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 2365.6732933495896,
+              "full_log_runtime_sd": 1.539347484653855
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1201.527849301682,
+              "full_log_runtime_sd": 0.6938543954056833
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 2255.359126029407,
+              "full_log_runtime_sd": 1.539347484653855
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1144.4133028230833,
+              "full_log_runtime_sd": 0.6938543954056826
+            }
+          }
+        }
+      },
+      "guarded_sha": {
+        "queries": {
+          "1000": [
+            "ad_required|european_local_vol|jax|forward|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "5000": [
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "25000": [
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "100000": [
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ]
+        },
+        "path_count": 600000,
+        "full_runs": 4,
+        "replay_runtime_ms": 11584.866046999978,
+        "replay_cost": 0.000575463343118447,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        }
+      },
+      "gp_matched_guarded_sha": {
+        "queries": {
+          "1000": [
+            "ad_required|european_local_vol|jax|forward|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "5000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4"
+          ],
+          "25000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|e2-standard-4"
+          ],
+          "100000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4"
+          ]
+        },
+        "path_count": 600000,
+        "full_runs": 4,
+        "replay_runtime_ms": 11488.845598333328,
+        "replay_cost": 0.000528230764113355,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 6092.439159836151,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 3763.8131038122124,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 5831.2741194099035,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 3658.1036647831406,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 4388.7605783805175,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 2873.532380514332,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 4205.608310401715,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 2839.5381258918133,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 3871.7344644847158,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 2488.860549545674,
+              "full_log_runtime_sd": 1.9620040777625696
+            }
+          },
+          "25000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 5888.06991296001,
+              "full_log_runtime_sd": 1.5314755761264447
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2682.6182059008383,
+              "full_log_runtime_sd": 1.2285463992874357
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 5353.747428535755,
+              "full_log_runtime_sd": 1.5314755761264447
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2309.204823496284,
+              "full_log_runtime_sd": 1.228546399287435
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 3914.436563829318,
+              "full_log_runtime_sd": 1.2284821106255899
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1500.5178401415094,
+              "full_log_runtime_sd": 1.2284136437303608
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 3952.2808391638837,
+              "full_log_runtime_sd": 1.228482110625589
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1322.8923539092318,
+              "full_log_runtime_sd": 1.228413643730361
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 3623.5614985567427,
+              "full_log_runtime_sd": 1.2284821106255883
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1281.8798230005593,
+              "full_log_runtime_sd": 1.2284136437303612
+            }
+          },
+          "100000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 6255.570570041907,
+              "full_log_runtime_sd": 0.6946325890718977
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2473.355468442148,
+              "full_log_runtime_sd": 0.6937875152259415
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 5308.169756060852,
+              "full_log_runtime_sd": 1.3236404436563836
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2200.2163033129036,
+              "full_log_runtime_sd": 0.6938225037034461
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 3710.786418601849,
+              "full_log_runtime_sd": 1.0069603422685065
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1328.8203153803934,
+              "full_log_runtime_sd": 0.6938184339414627
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 3785.80316044513,
+              "full_log_runtime_sd": 1.0069603422685063
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1202.6979746689428,
+              "full_log_runtime_sd": 0.6938184339414634
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 3447.161421946484,
+              "full_log_runtime_sd": 1.0069603422685058
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1145.347690926941,
+              "full_log_runtime_sd": 0.6938184339414608
+            }
+          }
+        }
+      },
+      "gp_lean": {
+        "queries": {
+          "1000": [
+            "ad_required|european_local_vol|jax|forward|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "5000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4"
+          ],
+          "25000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4"
+          ],
+          "100000": [
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4"
+          ]
+        },
+        "path_count": 210000,
+        "full_runs": 1,
+        "replay_runtime_ms": 4427.473631666681,
+        "replay_cost": 0.00021582175689349516,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "regret_pct": 99.52257467027619
+          },
+          "balanced": {
+            "candidate": "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "regret_pct": 99.52257467027614
+          },
+          "cost_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "regret_pct": 99.52257467027611
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 6092.439159836151,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 3763.8131038122124,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 5831.2741194099035,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 3658.1036647831406,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 4388.7605783805175,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 2873.532380514332,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 4205.608310401715,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 2839.5381258918133,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 3871.7344644847158,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 2488.860549545674,
+              "full_log_runtime_sd": 1.9620040777625696
+            }
+          },
+          "25000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 4405.494372937419,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2679.2408535983805,
+              "full_log_runtime_sd": 1.2285500167572267
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 4005.710618114156,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2306.2975897310293,
+              "full_log_runtime_sd": 1.228550016757226
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 2781.024205865486,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1496.7567368019577,
+              "full_log_runtime_sd": 1.2285500167572267
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 2536.8633157702197,
+              "full_log_runtime_sd": 1.678298384362867
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1316.3467169816308,
+              "full_log_runtime_sd": 1.2285500167572265
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 2437.8095110966074,
+              "full_log_runtime_sd": 1.678298384362867
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1276.9853878415036,
+              "full_log_runtime_sd": 1.2285500167572267
+            }
+          },
+          "100000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 4111.593762418671,
+              "full_log_runtime_sd": 1.578300023965981
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2450.2117033585114,
+              "full_log_runtime_sd": 0.9817408888519537
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 3738.480496687349,
+              "full_log_runtime_sd": 1.5783000239659806
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2109.148693443135,
+              "full_log_runtime_sd": 0.9817408888519525
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 2561.7606651547258,
+              "full_log_runtime_sd": 1.5393474846538548
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1327.9802140536606,
+              "full_log_runtime_sd": 0.6938543954056826
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 2365.6732933495896,
+              "full_log_runtime_sd": 1.539347484653855
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1201.527849301682,
+              "full_log_runtime_sd": 0.6938543954056833
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 2255.359126029407,
+              "full_log_runtime_sd": 1.539347484653855
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1144.4133028230833,
+              "full_log_runtime_sd": 0.6938543954056826
+            }
+          }
+        }
+      },
+      "latest_probe_lean": {
+        "queries": {
+          "1000": [
+            "ad_required|european_local_vol|jax|forward|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "5000": [
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4"
+          ],
+          "25000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4"
+          ],
+          "100000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4"
+          ]
+        },
+        "path_count": 210000,
+        "full_runs": 1,
+        "replay_runtime_ms": 3250.115038333334,
+        "replay_cost": 0.00016019810423956857,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        }
+      },
+      "gp_lean_final_median": {
+        "queries": {
+          "1000": [
+            "ad_required|european_local_vol|jax|forward|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4",
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4"
+          ],
+          "5000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4"
+          ],
+          "25000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4",
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4"
+          ],
+          "100000": [
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4"
+          ]
+        },
+        "path_count": 210000,
+        "full_runs": 1,
+        "replay_runtime_ms": 3250.115038333334,
+        "replay_cost": 0.00016019810423956857,
+        "objectives": {
+          "speed_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "balanced": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          },
+          "cost_sensitive": {
+            "candidate": "ad_required|european_local_vol|jax|reverse|t2d-standard-4",
+            "regret_pct": 0.0
+          }
+        },
+        "full_budget_forecasts_before_query": {
+          "5000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 6092.439159836151,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 3763.8131038122124,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 5831.2741194099035,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 3658.1036647831406,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 4388.7605783805175,
+              "full_log_runtime_sd": 1.9620040777625696
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 2873.532380514332,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 4205.608310401715,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 2839.5381258918133,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 3871.7344644847158,
+              "full_log_runtime_sd": 1.9620040777625698
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 2488.860549545674,
+              "full_log_runtime_sd": 1.9620040777625696
+            }
+          },
+          "25000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 4405.494372937419,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2679.2408535983805,
+              "full_log_runtime_sd": 1.2285500167572267
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 4005.710618114156,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2306.2975897310293,
+              "full_log_runtime_sd": 1.228550016757226
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 2781.024205865486,
+              "full_log_runtime_sd": 1.6782983843628667
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1496.7567368019577,
+              "full_log_runtime_sd": 1.2285500167572267
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 2536.8633157702197,
+              "full_log_runtime_sd": 1.678298384362867
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1316.3467169816308,
+              "full_log_runtime_sd": 1.2285500167572265
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 2437.8095110966074,
+              "full_log_runtime_sd": 1.678298384362867
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1276.9853878415036,
+              "full_log_runtime_sd": 1.2285500167572267
+            }
+          },
+          "100000": {
+            "ad_required|european_local_vol|jax|forward|e2-standard-4": {
+              "full_runtime_median_ms": 4111.593762418671,
+              "full_log_runtime_sd": 1.578300023965981
+            },
+            "ad_required|european_local_vol|jax|reverse|e2-standard-4": {
+              "full_runtime_median_ms": 2450.2117033585114,
+              "full_log_runtime_sd": 0.9817408888519537
+            },
+            "ad_required|european_local_vol|jax|forward|n2-standard-4": {
+              "full_runtime_median_ms": 3738.480496687349,
+              "full_log_runtime_sd": 1.5783000239659806
+            },
+            "ad_required|european_local_vol|jax|reverse|n2-standard-4": {
+              "full_runtime_median_ms": 2109.148693443135,
+              "full_log_runtime_sd": 0.9817408888519525
+            },
+            "ad_required|european_local_vol|jax|forward|n2d-standard-4": {
+              "full_runtime_median_ms": 2561.7606651547258,
+              "full_log_runtime_sd": 1.5393474846538548
+            },
+            "ad_required|european_local_vol|jax|reverse|n2d-standard-4": {
+              "full_runtime_median_ms": 1327.9802140536606,
+              "full_log_runtime_sd": 0.6938543954056826
+            },
+            "ad_required|european_local_vol|jax|forward|t2d-standard-4": {
+              "full_runtime_median_ms": 2365.6732933495896,
+              "full_log_runtime_sd": 1.539347484653855
+            },
+            "ad_required|european_local_vol|jax|reverse|t2d-standard-4": {
+              "full_runtime_median_ms": 1201.527849301682,
+              "full_log_runtime_sd": 0.6938543954056833
+            },
+            "ad_required|european_local_vol|jax|forward|c2d-standard-4": {
+              "full_runtime_median_ms": 2255.359126029407,
+              "full_log_runtime_sd": 1.539347484653855
+            },
+            "ad_required|european_local_vol|jax|reverse|c2d-standard-4": {
+              "full_runtime_median_ms": 1144.4133028230833,
+              "full_log_runtime_sd": 0.6938543954056826
+            }
+          }
+        }
+      }
+    }
+  }
+}
